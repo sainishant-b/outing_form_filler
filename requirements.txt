@@ -1,0 +1,14 @@
+# College Outing Form Automation - Dependencies
+
+# Browser automation
+selenium>=4.0.0
+
+# PDF manipulation
+pikepdf>=8.0.0
+
+# Gmail API
+google-auth-oauthlib>=1.0.0
+google-api-python-client>=2.0.0
+
+# PDF reading (for verification)
+PyPDF2>=3.0.0
